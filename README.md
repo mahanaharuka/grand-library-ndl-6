@@ -1,13 +1,13 @@
 # grand-library-ndl-6
 
-Public-domain Japanese works (published up to 1930) formatted for the VRChat world "Grand Library" (大図書館) (Shard repository 6 of 6).
+Public-domain Japanese works (published up to 1930) formatted for the VRChat world "Grand Library" (大図書館) (Shard repository 6 of 10).
 
 ## Source and Disclaimer
 - 国立国会図書館の次世代デジタルライブラリーで公開されている著作権保護期間満了の資料の全文テキストをもとにしています。
 - 国立国会図書館が大図書館の運営に関わっているわけではありません。
 - 本文は機械で読み取ったものであり、読み取りの誤りを含みます。AI による本文の書き直しや誤りの修正は行っていません。
 - 差別的な表現や、残酷な描写、性的な描写を含む作品があります。
-- This repository contains 317 works in 34 bundles (`b2596`–`b2629`, part of 25,112 works total across repositories 1–6).
+- This repository contains 3,972 works in 400 bundles (`b2596`–`b2995`, part of 44,344 works total across repositories 1–10).
 
 ## Format
 - `books/ndl1/b<NNNN>.bin` — `GLB1` vertical-text bundles (15x30 grid, up to 10 works per bundle).
